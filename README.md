@@ -4,7 +4,7 @@ Hybrid retrieval for LLM agents: several candidate channels, rank fusion, a cros
 reranker, an optional small local LLM that decides borderline cases (and is allowed to say
 "no answer"), and a resident service so models are loaded once.
 
-It is the cleaned-up core of a memory-search system that runs in my own agent setup (about 38,000
+It is the cleaned-up core of a memory-search system that runs in my own agent setup (about 41,000
 text chunks of notes and task records), designed and operated with AI coding agents.
 The deployed system's corpus and benchmark are private; this repository contains the pipeline, a
 dependency-free demo with a fictional corpus, adapters for real models, tests, and the measured
@@ -97,9 +97,11 @@ do not read the ordering as a ranking of methods.
 Single runs, design choices made on the same questions, 3–6 questions of 240 is noise. Full tables and
 caveats in [docs/measurements.md](docs/measurements.md).
 
-* Correct chunk among the 10 candidates, of 240 answerable questions:
-  BM25 + one embedder 158, + reranker 168, + a second embedder **173**. Indexing the title line with
-  each chunk: 144 → 158.
+* Latest run (snapshot of 19 Dec 2026, 41,111 chunks, 240 answerable questions), correct chunk among the
+  top 10: BM25 + BGE-M3 **198**, + second embedder 205, + reranker **208** (top 4: 171 / 185 / 199).
+* Earlier ablation on the older pipeline (one chunk per file, drop chunks without a query word), top 10:
+  BM25 + one embedder 158, + reranker 168, + a second embedder 173. Indexing the title line with
+  each chunk: 144 → 158. Different pipeline from the latest run, so the two series are not comparable.
 * Two plausible filters cost accuracy and were removed: "chunk must contain a query word"
   (+23 questions in the list when removed) and "one chunk per file" (+12).
 * A small 8B model as the selector is clearly worse than a large one (121 vs 152 correct) and no model

@@ -16,6 +16,21 @@ choices in this repository can be traced to evidence, not as a general claim abo
   is a held-out estimate. A difference of 3–6 questions out of 240 should be read as noise;
   significance was not tested.
 
+## Latest run (snapshot of 19 Dec 2026, 41,111 chunks)
+
+Reference chunk in the first K results, of 240 answerable questions, no selector:
+
+| Method | First | In 4 | In 10 | In 20 |
+|---|---:|---:|---:|---:|
+| BM25 | 78 | 133 | 158 | 169 |
+| BGE-M3 | 102 | 156 | 182 | 195 |
+| BM25 + BGE-M3 | 116 | 171 | 198 | 208 |
+| BM25 + BGE-M3 + Giga | 129 | 185 | 205 | 216 |
+| three channels + reranker | 165 | 199 | 208 | 217 |
+
+Sections 1–3 below are an earlier ablation on a pipeline that kept one chunk per file and dropped
+chunks without a query word. The numbers there (158, 168, 173) are not comparable with this table.
+
 ## 1. What to index (BM25 + one dense channel, no reranker)
 
 | Indexed text | Correct chunk in the list (of 240) |
