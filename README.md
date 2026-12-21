@@ -69,7 +69,7 @@ With real models (BGE-M3, BGE-reranker-v2-m3, and optionally a llama.cpp server 
 ```sh
 pip install ".[models]"
 python examples/real_models.py --embedder BAAI/bge-m3 --reranker BAAI/bge-reranker-v2-m3 \
-       --selector-url http://127.0.0.1:8091
+       --selector-url http://127.0.0.1:8080
 ```
 
 ## What the demo shows, and what it does not

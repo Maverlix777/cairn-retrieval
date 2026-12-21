@@ -2,7 +2,7 @@
 
     pip install "cairn-retrieval[models]"
     python examples/real_models.py --embedder BAAI/bge-m3 --reranker BAAI/bge-reranker-v2-m3 \
-        [--selector-url http://127.0.0.1:8091] [--device cpu]
+        [--selector-url http://127.0.0.1:8080] [--device cpu]
 
 Prints the same ablation table as ``cairn eval``. Thresholds are the ones used with
 the cross-encoder in production (floor -6, confident 1.0 on raw logits).

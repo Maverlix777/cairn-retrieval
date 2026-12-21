@@ -82,7 +82,7 @@ class CrossEncoderReranker:
 
 
 class LlamaCppSelector:
-    def __init__(self, url: str = "http://127.0.0.1:8091", model: str = "local", timeout: float = 20.0,
+    def __init__(self, url: str = "http://127.0.0.1:8080", model: str = "local", timeout: float = 20.0,
                  snippet_chars: int = 280):
         self.url, self.model, self.timeout, self.snippet_chars = url.rstrip("/"), model, timeout, snippet_chars
 
