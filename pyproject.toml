@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cairn-retrieval"
+version = "0.1.0"
+description = "Hybrid retrieval for LLM agents: BM25 + catalog + dense channels, RRF fusion, cross-encoder rerank, optional small-LLM selector, resident service."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+models = ["torch", "transformers>=4.51"]
+
+[project.scripts]
+cairn = "cairn.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

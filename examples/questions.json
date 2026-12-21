@@ -1,0 +1,186 @@
+[
+ {
+  "q": "What should I do when p95 latency of the tracking API stays high?",
+  "answerable": true,
+  "doc": "incident-runbook-tracking-api.md",
+  "phrase": "p95 latency"
+ },
+ {
+  "q": "What does a low cache hit ratio usually mean after a deploy?",
+  "answerable": true,
+  "doc": "incident-runbook-tracking-api.md",
+  "phrase": "warm-up job failed"
+ },
+ {
+  "q": "How many connections does the database pool have per instance?",
+  "answerable": true,
+  "doc": "incident-runbook-tracking-api.md",
+  "phrase": "40 connections"
+ },
+ {
+  "q": "Why did we put a queue between the scanners and the store?",
+  "answerable": true,
+  "doc": "adr-007-event-queue.md",
+  "phrase": "lost updates"
+ },
+ {
+  "q": "How long does the event queue keep events?",
+  "answerable": true,
+  "doc": "adr-007-event-queue.md",
+  "phrase": "seven days"
+ },
+ {
+  "q": "What should a new engineer ship during the first week?",
+  "answerable": true,
+  "doc": "onboarding-new-engineers.md",
+  "phrase": "one small change to production"
+ },
+ {
+  "q": "What do proof of delivery photos look like for customers in version 2.4?",
+  "answerable": true,
+  "doc": "release-notes-2-4.md",
+  "phrase": "up to three photos"
+ },
+ {
+  "q": "Why are photos rejected at upload?",
+  "answerable": true,
+  "doc": "release-notes-2-4.md",
+  "phrase": "low light"
+ },
+ {
+  "q": "How wide is a standard delivery window?",
+  "answerable": true,
+  "doc": "customer-faq-delivery-windows.md",
+  "phrase": "two hours"
+ },
+ {
+  "q": "Until when can I change my delivery slot?",
+  "answerable": true,
+  "doc": "customer-faq-delivery-windows.md",
+  "phrase": "18:00 on the day before delivery"
+ },
+ {
+  "q": "How often are service credentials rotated?",
+  "answerable": true,
+  "doc": "security-key-rotation.md",
+  "phrase": "every 90 days"
+ },
+ {
+  "q": "Why was the route planner migration postponed?",
+  "answerable": true,
+  "doc": "team-meeting-2026-11-03.md",
+  "phrase": "holiday peak is too close"
+ },
+ {
+  "q": "When does the deployment freeze for the holiday peak start?",
+  "answerable": true,
+  "doc": "capacity-plan-holiday-peak.md",
+  "phrase": "20 November"
+ },
+ {
+  "q": "When do drivers receive their routes in the app?",
+  "answerable": true,
+  "doc": "route-planner-overview.md",
+  "phrase": "05:30"
+ },
+ {
+  "q": "How many scans can the driver app store offline?",
+  "answerable": true,
+  "doc": "mobile-app-offline-mode.md",
+  "phrase": "500 scans"
+ },
+ {
+  "q": "What does the Plus plan cost per parcel?",
+  "answerable": true,
+  "doc": "pricing-plans.md",
+  "phrase": "2.60 euros"
+ },
+ {
+  "q": "When are delivery photos deleted?",
+  "answerable": true,
+  "doc": "data-retention-policy.md",
+  "phrase": "90 days after delivery"
+ },
+ {
+  "q": "How long do we keep invoices?",
+  "answerable": true,
+  "doc": "data-retention-policy.md",
+  "phrase": "ten years"
+ },
+ {
+  "q": "What should the support team expect when a customer sees a scan late?",
+  "answerable": true,
+  "doc": "adr-007-event-queue.md",
+  "phrase": "20 seconds late"
+ },
+ {
+  "q": "Who do I tell if I accidentally post a password in a ticket?",
+  "answerable": true,
+  "doc": "security-key-rotation.md",
+  "phrase": "report it to the platform team"
+ },
+ {
+  "q": "Which plan lets a company get one-hour slots?",
+  "answerable": true,
+  "doc": "customer-faq-delivery-windows.md",
+  "phrase": "one-hour window"
+ },
+ {
+  "q": "How do I scale out the API when the connection pool is saturated?",
+  "answerable": true,
+  "doc": "incident-runbook-tracking-api.md",
+  "phrase": "burst-tracking"
+ },
+ {
+  "q": "What is the maximum workload per driver?",
+  "answerable": true,
+  "doc": "route-planner-overview.md",
+  "phrase": "90 parcels per driver"
+ },
+ {
+  "q": "How long are customer addresses stored after a parcel arrives?",
+  "answerable": true,
+  "doc": "data-retention-policy.md",
+  "phrase": "30 days after delivery"
+ },
+ {
+  "q": "Who is the CEO of the company?",
+  "answerable": false
+ },
+ {
+  "q": "What is the vacation policy for engineers?",
+  "answerable": false
+ },
+ {
+  "q": "Which cloud provider hosts the production cluster?",
+  "answerable": false
+ },
+ {
+  "q": "How do I reset my email password?",
+  "answerable": false
+ },
+ {
+  "q": "What is the office address in Helsinki?",
+  "answerable": false
+ },
+ {
+  "q": "Does the mobile app support dark mode?",
+  "answerable": false
+ },
+ {
+  "q": "What was the revenue in the last quarter?",
+  "answerable": false
+ },
+ {
+  "q": "Which programming languages are allowed for new services?",
+  "answerable": false
+ },
+ {
+  "q": "What is the capacity plan for next spring?",
+  "answerable": false
+ },
+ {
+  "q": "How long are driver signatures stored?",
+  "answerable": false
+ }
+]
